@@ -3217,13 +3217,13 @@ input, select, textarea {
 		-webkit-transition: background-color 0.2s ease, border-top-left-radius 0.2s ease, border-top-right-radius 0.2s ease, padding 0.2s ease;
 		-ms-transition: background-color 0.2s ease, border-top-left-radius 0.2s ease, border-top-right-radius 0.2s ease, padding 0.2s ease;
 		transition: background-color 0.2s ease, border-top-left-radius 0.2s ease, border-top-right-radius 0.2s ease, padding 0.2s ease;
-		background-color: #ffffff;
-		color: #636363;
+		background-color: #12151aef;
+		color: #d8dee9;
 		position: absolute;
 		width: 64em;
 		max-width: calc(100% - 4em);
 		padding: 1em;
-		background-color: #f7f7f7;
+		background-color: #12151aef;
 		border-top-left-radius: 0.25em;
 		border-top-right-radius: 0.25em;
 		cursor: default;
@@ -3231,19 +3231,19 @@ input, select, textarea {
 	}
 
 		#nav input, #nav select, #nav textarea {
-			color: #636363;
+			color: #fffS;
 		}
 
 		#nav a:hover {
-			color: #636363;
+			color: #fff;
 		}
 
 		#nav strong, #nav b {
-			color: #636363;
+			color: #fffS;
 		}
 
 		#nav h1, #nav h2, #nav h3, #nav h4, #nav h5, #nav h6 {
-			color: #636363;
+			color: #fff;
 		}
 
 		#nav blockquote {
@@ -3252,7 +3252,7 @@ input, select, textarea {
 
 		#nav code {
 			background: rgba(222, 222, 222, 0.25);
-			border-color: #dddddd;
+			border-color: #000;
 		}
 
 		#nav hr {
@@ -3295,11 +3295,11 @@ input, select, textarea {
 				}
 
 					#nav ul li a:hover {
-						background-color: rgba(222, 222, 222, 0.25);
+						background-color: #85181a;
 					}
 
 					#nav ul li a.active {
-						background-color: #ffffff;
+						background-color: #E00104;
 						box-shadow: none;
 					}
 
@@ -3307,7 +3307,7 @@ input, select, textarea {
 			position: fixed;
 			top: 0;
 			padding: 0.5em 1em;
-			background-color: rgba(247, 247, 247, 0.95);
+			background-color: #12151aef;
 			border-top-left-radius: 0;
 			border-top-right-radius: 0;
 			z-index: 10000;
